@@ -2,7 +2,10 @@
 
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
 [![LightGBM](https://img.shields.io/badge/Model-LightGBM%20%2B%20Isolation%20Forest-green.svg)](https://lightgbm.readthedocs.io/)
-[![Streamlit App](https://img.shields.io/badge/Live%20Demo-Streamlit%20Cloud-FF4B4B.svg)](<YOUR-STREAMLIT-APP-URL>)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-ShreyashRaul%2Fcredit--card--fraud--engine-181717.svg?logo=github)](https://github.com/ShreyashRaul/credit-card-fraud-engine)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit%20Cloud-FF4B4B.svg)](PASTE_YOUR_STREAMLIT_APP_URL_HERE)
+
+> **Live Interactive App:** [Launch Fraud Risk Simulator on Streamlit Cloud](PASTE_YOUR_STREAMLIT_APP_URL_HERE)
 
 An end-to-end Machine Learning system that detects fraudulent credit card transactions under extreme class imbalance (**172:1** legitimate-to-fraud ratio). The pipeline combines **unsupervised anomaly scoring (Isolation Forest)** with **supervised gradient boosting (LightGBM)**, post-training **threshold optimization**, **SHAP explainability**, and a multi-page **Streamlit** interface for real-time and batch risk screening.
 
