@@ -9,8 +9,8 @@ PROCESSED_DATA_DIR=ROOT_DIR/"data"/"processed"
 MODELS_DIR=ROOT_DIR/"models"
 
 #Exract file path
-RAW_TRAIN_DIR=RAW_DATA_DIR/"fraudtrain.csv"
-RAW_TEST_DIR=RAW_DATA_DIR/"fraudtest.csv"
+RAW_TRAIN_CSV=RAW_DATA_DIR/"fraudtrain.csv"
+RAW_TEST_CSV=RAW_DATA_DIR/"fraudtest.csv"
 
 PROCESSED_TRAIN_PARQUET=PROCESSED_DATA_DIR/"train_clean.parquet"
 PROCESSED_TEST_PARQUET=PROCESSED_DATA_DIR/"test_clean.parquet"
