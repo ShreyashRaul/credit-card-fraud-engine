@@ -1,0 +1,52 @@
+{
+  "feature_cols": [
+    "category",
+    "amt",
+    "amt_log",
+    "amt_to_cat_mean",
+    "gender",
+    "city_pop",
+    "hour",
+    "day_of_week",
+    "is_late_night",
+    "hour_sin",
+    "hour_cos",
+    "sec_since_last_tx",
+    "customer_age",
+    "distance_km",
+    "anomaly_score"
+  ],
+  "anomaly_cols": [
+    "amt_log",
+    "amt_to_cat_mean",
+    "hour_sin",
+    "hour_cos",
+    "sec_since_last_tx",
+    "customer_age",
+    "distance_km"
+  ],
+  "categories": [
+    "entertainment",
+    "food_dining",
+    "gas_transport",
+    "grocery_net",
+    "grocery_pos",
+    "health_fitness",
+    "home",
+    "kids_pets",
+    "misc_net",
+    "misc_pos",
+    "personal_care",
+    "shopping_net",
+    "shopping_pos",
+    "travel"
+  ],
+  "optimal_threshold": 0.9821,
+  "metrics": {
+    "pr_auc": 0.9065,
+    "roc_auc": 0.9972,
+    "best_f1": 0.8537,
+    "test_rows": 555719,
+    "test_fraud_cases": 2145
+  }
+}
